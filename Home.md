@@ -9,8 +9,6 @@ Pool stat management component.
 Component for tracking any numeric stat pool, for example: health, stamina, hunger, etc, where you have current, maximum and minimum values.
 Handles value modifications, boundary management, and emits various signals for value changes.
 
-Check the [**Official Repository**](https://github.com/shoyguer/godot-stat-pool) for more information.
-
 ## Properties
 | Type | Name | Default |
 |------|------|---------|
