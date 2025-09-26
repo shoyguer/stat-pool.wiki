@@ -1,4 +1,3 @@
-## Code Reference
 ### Properties
 - `value` - Current value (limited by `min_value` and `max_value`)
 - `min_value` - Minimum allowed `value`
