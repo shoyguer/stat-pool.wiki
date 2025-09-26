@@ -42,6 +42,8 @@ Handles value modifications, boundary management, and emits various signals for 
 | `restored_fully(StatPool stat)` |
 | `value_changed(int old_value, int new_value, bool increased)` |
 
+___
+
 ## Property Descriptions
 ### `max_value: int = 100`
 Maximum possible stat value.
@@ -55,6 +57,8 @@ If it ever goes above or equal `max_value`, then `max_value` will be automatical
 
 ### `value: int = 100`
 Current stat value. Automatically clamped between `min_value` and `max_value` when set.
+
+___
 
 ## Method Descriptions
 
@@ -78,6 +82,8 @@ Returns `true` if `value` is at `min_value`.
 
 ### `is_filled() const`
 Returns `true` if `value` is at `max_value`.
+
+___
 
 ## Signal Descriptions
 
