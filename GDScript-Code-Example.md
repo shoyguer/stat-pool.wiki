@@ -1,4 +1,4 @@
-### Basic Health System
+## Basic Health System
 
 ```gdscript
 # Create a health stat
