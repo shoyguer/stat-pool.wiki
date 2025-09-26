@@ -1,4 +1,8 @@
-# StatPool
+# StatPool - Class Reference
+
+## Code Examples
+- [GDScript](https://github.com/shoyguer/stat-pool/wiki/GDScript-Code-Example)
+- [C#](https://github.com/shoyguer/stat-pool/wiki/C%23-code-example)
 
 **Inherits:** Resource
 
@@ -102,7 +106,3 @@ Signal emitted when `value` changes.
 `old_value` - Represents the previous value before the change.
 `new_value` - Represents the new value after the change.
 `increased` - Indicates whether the value was increased (`true`) or decreased (`false`).
-
-## Code Examples
-- [GDScript](https://github.com/shoyguer/stat-pool/wiki/GDScript-Code-Example)
-- [C#](https://github.com/shoyguer/stat-pool/wiki/C%23-code-example)
