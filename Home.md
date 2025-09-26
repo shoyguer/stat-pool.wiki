@@ -1,3 +1,5 @@
+Check the class reference
+
 ### Properties
 - `value` - Current value (limited by `min_value` and `max_value`)
 - `min_value` - Minimum allowed `value`
@@ -19,3 +21,7 @@
 - `depleted(stat)` - When reaching minimum
 - `restored_fully(stat)` - When leaving minimum
 - `fully_restored(stat)` - When reaching maximum
+
+Code Examples:
+- [GDScript](https://github.com/shoyguer/stat-pool/wiki/GDScript-Code-Example)
+- [C#](https://github.com/shoyguer/stat-pool/wiki/C%23-code-example)
