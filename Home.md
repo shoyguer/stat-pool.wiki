@@ -1,6 +1,6 @@
 # StatPool - Class Reference
 
-## Code Examples
+## Usage Examples
 - [GDScript](https://github.com/shoyguer/stat-pool/wiki/GDScript-Code-Example)
 - [C#](https://github.com/shoyguer/stat-pool/wiki/C%23-code-example)
 
