@@ -4,7 +4,8 @@
 - [GDScript](https://github.com/shoyguer/stat-pool/wiki/GDScript-Code-Example)
 - [C#](https://github.com/shoyguer/stat-pool/wiki/C%23-code-example)
 
-**Inherits:** Resource
+## Inherits
+Resource
 
 ## Brief Description
 Pool stat management component.
